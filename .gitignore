@@ -1,0 +1,13 @@
+.local/
+.venv*/
+__pycache__/
+*.csv
+*.zip
+*.np[yz]
+*.npy
+*.pt
+*.safetensors
+data/
+runs/
+.DS_Store
+catboost_info/
